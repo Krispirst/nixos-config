@@ -107,6 +107,17 @@
      lazygit
      nodejs
      gh
+
+   #auto git after update :)
+    (writeShellScriptBin "nrs" ''
+    set -e
+    cd "$HOME/nixos-config"
+    git add -A
+    sudo nixos-rebuild switch --flake .#nixos
+    git commit -m "update $(date '+%F %H:%M')" || true
+    git push
+  '')  
+
    ];
 
   # Some programs need SUID wrappers, can be configured further or are
