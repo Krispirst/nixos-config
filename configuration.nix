@@ -10,7 +10,7 @@
       ./hardware-configuration.nix
     ];
 
-  # Use the systemd-boot EFI boot loader.
+  # Use GRUB boot loader.
     boot.loader.systemd-boot.enable = false;
     boot.loader.efi.canTouchEfiVariables = true;
     boot.loader.grub = {
@@ -114,6 +114,7 @@
      lazygit
      nodejs
      gh
+     obsidian
 
    #auto git after update :)
     (writeShellScriptBin "nrs" ''
