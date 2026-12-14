@@ -124,18 +124,6 @@
      gh
      obsidian
 
-   # fish plugins
-    fishPlugins.done
-    fishPlugins.fzf-fish
-    fishPlugins.forgit
-    fishPlugins.hydro
-    fzf
-    fishPlugins.grc
-    grc
-    # Use 3rd-party fish plugins manually packaged.
-    # (pkgs.callPackage ../fish-colored-man.nix { inherit (pkgs.fishPlugins) buildFishPlugin; } )
-
-
    #auto git after update :)
     (writeShellScriptBin "nrs" ''
     set -e
