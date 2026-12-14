@@ -9,6 +9,8 @@
     [ # Include the results of the hardware scan.
       ./hardware-configuration.nix
     ];
+ 
+   nix.settings.experimental-features = [ "nix-command" "flakes" ]; 
 
   # Use GRUB boot loader.
     boot.loader.systemd-boot.enable = false;
@@ -110,6 +112,8 @@
 
   # Allow unfree packages
   nixpkgs.config.allowUnfree = true;
+
+ #
 
   # List packages installed in system profile.
   # You can use https://search.nixos.org/ to find more packages (and options).
