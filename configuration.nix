@@ -83,7 +83,7 @@
   users.users."krispirst" = {
     isNormalUser = true;
     description = "Krispirst";
-    extraGroups = [ "networkmanager" "wheel" ];
+    extraGroups = [ "networkmanager" "wheel" "dialout" ];
     shell = pkgs.fish;
     packages = with pkgs; [
      # something
