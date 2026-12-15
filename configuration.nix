@@ -129,7 +129,7 @@
      obsidian
 	arduino-ide
 	yt-dlp	
-
+	mpv
    #auto git after update :)
     (writeShellScriptBin "nrs" ''
     set -e
