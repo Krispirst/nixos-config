@@ -127,6 +127,8 @@
      nodejs
      gh
      obsidian
+	arduino-ide
+	
 
    #auto git after update :)
     (writeShellScriptBin "nrs" ''
