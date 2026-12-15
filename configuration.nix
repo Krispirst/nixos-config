@@ -128,7 +128,7 @@
      gh
      obsidian
 	arduino-ide
-	
+	yt-dlp	
 
    #auto git after update :)
     (writeShellScriptBin "nrs" ''
